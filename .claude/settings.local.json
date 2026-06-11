@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell(npx -y @angular/cli@21 new --help 2>&1 | Select-Object -First 120)",
+      "PowerShell(npx -y @angular/cli@21 new angular-architecture --directory . --style scss --ssr false --zoneless true --test-runner vitest --routing true --ai-config claude --skip-git --package-manager npm --defaults 2>&1 | Select-Object -Last 60)",
+      "PowerShell(npx ng add @angular-eslint/schematics --skip-confirmation 2>&1 | Select-Object -Last 40)",
+      "PowerShell(npx vitest run 2>&1 | Select-Object -Last 30)",
+      "PowerShell(npx ng test --watch false 2>&1 | Select-Object -Last 30)",
+      "PowerShell(git *)"
+    ]
+  }
+}

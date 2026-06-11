@@ -1,0 +1,22 @@
+# Build output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Dependencies
+/node_modules
+
+# Caches & coverage
+/.angular/cache
+/coverage
+.vitest
+
+# Misc
+package-lock.json
+*.log
+
+# Agent / skill tooling (not app code)
+/.agents
+/.claude
+skills-lock.json
